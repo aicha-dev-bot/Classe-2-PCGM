@@ -1,0 +1,35 @@
+body{
+    margin-left: 23px;
+    background-color: rgb(252, 244, 233);
+}
+
+.classe{
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-weight: bold;
+}
+h1{
+    background-color: rgb(223, 177, 223);
+    border: 15px 15px 15px 15px;
+}
+
+h2{
+    background-color: rgb(223, 177, 223);
+}
+
+h4{
+    margin-left: 40px;
+}
+
+span{
+    background-color: rgb(150, 82, 150);
+    color: white;
+}
+
+.title{
+    display: flex;
+}
+
+.blue p{
+    color: rgb(87, 115, 168);
+}
